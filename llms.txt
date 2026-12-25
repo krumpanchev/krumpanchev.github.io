@@ -22,9 +22,9 @@ I lead cloud-side delivery for a video telematics platform and am accountable fo
 
 ## Experience
 - Oct 2024 – now: Manager, Cloud Software — Xirgo Technologies
-- 2022 – 2024: QA Team Lead — Sensata INSIGHTS
-- 2021 – 2022: Junior QA Engineer — SmartWitness
-- 2013 – 2019: Architect & co-founder · Smart Bench Competition, 1st prize — HexaComb Labs
+- 2022 – 2024: Software QA Team Lead — Sensata INSIGHTS
+- 2021 – 2022: Junior Software QA Engineer — SmartWitness
+- 2013 – 2019: Architecture roles · Smart Bench Competition, 1st prize — including HexaComb Labs (co-founder, 2015 – 2019)
 - Education: MA in Architecture
 
 ## Skills
