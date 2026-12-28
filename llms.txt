@@ -19,12 +19,15 @@ I lead cloud-side delivery for a video telematics platform and am accountable fo
 - **Marketplace partner integration:** I coordinated cloud-side delivery for a major telematics marketplace partner that sells our devices to its customers: integration plans, testing approach, and both teams aligned on scope and timing.
 - **Hardware, firmware and cloud in step:** I work with the hardware and firmware team on features, timelines and documentation, so a device capability and its cloud support ship together.
 - **Getting features through the organization:** I push features through internal departments, raise risks early and work closely with support so customer issues reach the right team quickly.
+- **Monthly releases:** Over 18 months, my team and I released to production about once a month across several environments, with staged rollouts and rollback plans.
+- **A clear plan for what comes first:** I scoped initiatives into phased, estimated engineering work and introduced a Now/Next/Later roadmap.
+- **New regional cloud environments:** I coordinated the work to launch new regional cloud environments, from cost analysis to go-live. The engineering team built them.
 
 ## Experience
 - Oct 2024 – now: Manager, Cloud Software — Xirgo Technologies
 - 2022 – 2024: Software QA Team Lead — Sensata INSIGHTS
 - 2021 – 2022: Junior Software QA Engineer — SmartWitness
-- 2013 – 2019: Architecture roles · Smart Bench Competition, 1st prize — including HexaComb Labs (co-founder, 2015 – 2019)
+- 2013 – 2019: Architecture roles · Smart Bench Competition, 1st prize — including HexaComb Labs (co-founder, 2015 – 2019). At HexaComb Labs: I co-founded this architecture studio, won clients, set prices and ran the budget. I also led the design and delivery of built projects, coordinating engineering teams of 8 to 12 from concept to construction.
 - Education: MA in Architecture
 
 ## Skills
