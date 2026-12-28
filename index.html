@@ -13,9 +13,12 @@
 <link rel="alternate" hreflang="x-default" href="https://krumpanchev.com/">
 <link rel="me" href="https://www.linkedin.com/in/krumpanchev">
 <link rel="me" href="https://linktr.ee/krum.panchev">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#1F3A5F">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#1F3A5F">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0F1722">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Krum Panchev – Technical Program & Delivery Manager | IoT & Cloud APIs">
 <meta property="og:description" content="Krum Panchev (Крум Панчев) – Technical Program & Delivery Manager in Plovdiv, Bulgaria. Cloud APIs for IoT & video telematics on AWS. Open to roles in Spain & remote EU.">
@@ -93,16 +96,17 @@
 }
 </script>
 <style>
-:root{--bg:#F4F6F9;--card:#fff;--navy:#1F3A5F;--ink:#0F1C2E;--text:#3A4656;--muted:#5B6B80;--line:#E2E8F0}
+:root{--bg:#F4F6F9;--card:#fff;--navy:#1F3A5F;--ink:#0F1C2E;--text:#3A4656;--muted:#5B6B80;--line:#E2E8F0;--amber:#FFB547;--head:rgba(244,246,249,.92);--btn:#1F3A5F;--btnh:#17304f;--btnt:#fff;--ghosth:#e8eef6;--focus:#1F3A5F}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--navy)}a:focus-visible,.btn:focus-visible{outline:3px solid #7AA7E0;outline-offset:2px}
+a{color:var(--navy)}a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}.ck button:focus-visible{outline-color:#FFB547}
+.skip{position:absolute;left:-9999px;top:8px;z-index:60;background:var(--btn);color:var(--btnt);padding:10px 16px;border-radius:8px}.skip:focus{left:16px}
 .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:10;background:rgba(244,246,249,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;z-index:10;background:var(--head);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center}
-nav a{color:var(--text);text-decoration:none;font-size:15px}nav a:hover{color:var(--navy)}
+nav a{display:inline-block;padding:4px 0;color:var(--text);text-decoration:none;font-size:15px}nav a:hover{color:var(--navy)}
 .lang{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-weight:600;font-size:13px;color:var(--navy)}
 .hero{padding:72px 0 48px;display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;border-top:0}
 .photo{width:148px;height:148px;border-radius:50%;object-fit:cover;background:var(--navy);display:block;box-shadow:0 8px 30px rgba(15,28,46,.15)}
@@ -110,8 +114,8 @@ h1{font-size:46px;line-height:1.1;margin:0 0 6px;color:var(--ink);letter-spacing
 .role{font-size:22px;font-weight:600;color:var(--navy);margin:0 0 10px}
 .tag{margin:0 0 4px;font-size:18px}.loc{margin:0 0 24px;color:var(--muted);font-size:15px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--navy)}
-.btn:hover{background:#17304f}.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:#e8eef6}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--btn);color:var(--btnt);text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--btn)}
+.btn:hover{background:var(--btnh)}.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:var(--ghosth)}
 section{padding:44px 0;border-top:1px solid var(--line)}
 h2{font-size:28px;color:var(--ink);margin:0 0 20px;letter-spacing:-.015em}
 h3{font-size:18px;color:var(--ink);margin:0 0 6px}
@@ -122,19 +126,20 @@ h3{font-size:18px;color:var(--ink);margin:0 0 6px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .card p{margin:0;font-size:16px}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px;list-style:none;padding:0;margin:0}
-.how li{padding-left:18px;border-left:3px solid var(--navy)}.how p{margin:0;font-size:16px}
+.how li{padding-left:18px;border-left:3px solid var(--amber)}.how p{margin:0;font-size:16px}
 .how .gain{margin-top:6px;color:var(--navy);font-weight:600}
 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;padding:44px 0;border-top:1px solid var(--line)}.quotes figure{margin:0}.quotes blockquote{margin:0;font-size:19px;line-height:1.4;font-weight:600;color:var(--ink)}.quotes figcaption{margin-top:10px;color:var(--muted);font-size:15px}
 .tl{list-style:none;margin:0 0 8px;padding:0;border-left:2px solid var(--line)}
 .tl li{position:relative;padding:0 0 22px 24px}
 .tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--navy);box-shadow:0 0 0 4px var(--bg)}
+.tl li:first-child::before{background:var(--amber)}
 .tl .when{font-size:14px;color:var(--muted);font-weight:600}.tl .what{color:var(--ink);font-weight:600}
 .note{color:var(--muted);font-size:15px;margin:4px 0 0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .tags li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer a{color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer a,footer .linkbtn{color:var(--muted);display:inline-block;padding:5px 0}
 @media (max-width:760px){
  body{font-size:16px}nav ul li:not(:last-child){display:none}
  .hero{grid-template-columns:1fr;padding-top:40px;gap:20px}.photo{width:112px;height:112px}
@@ -144,6 +149,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .ck.show{display:flex}.ck p{margin:0;flex:1 1 260px}.ck button{font:inherit;font-weight:600;border-radius:999px;padding:8px 16px;cursor:pointer;border:1.5px solid #fff}
 .ck .y{background:#fff;color:#0F1C2E}.ck .n{background:transparent;color:#fff}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer}
+@media (prefers-color-scheme:dark){
+ :root{--bg:#0F1722;--card:#182435;--navy:#A5C8F2;--ink:#F1F5FA;--text:#C8D2DE;--muted:#9BAABD;--line:#2B3A50;--head:rgba(15,23,34,.92);--btn:#A5C8F2;--btnh:#BFD8F7;--btnt:#0F1C2E;--ghosth:#1D2B3F;--focus:#FFB547}
+ .ck{background:#1D2B3F;border:1px solid #3A4C66}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>
@@ -153,11 +162,12 @@ try{if(localStorage.getItem('kp_consent')==='granted')kpLoadGA();}catch(e){}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="/">Krum Panchev</a>
+<a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Krum Panchev</a>
 <nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#highlights">Highlights</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li><li><a class="lang" href="/es" hreflang="es" lang="es" title="Ver en español">ES</a></li></ul></nav>
 </div></header>
-<main>
+<main id="main" tabindex="-1">
 <div class="wrap">
 <section class="hero" aria-labelledby="name">
 <img class="photo" src="/profile.jpg" alt="Krum Panchev" width="148" height="148">
