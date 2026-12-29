@@ -7,7 +7,7 @@ I take complex, cross-team technology programs from customer need to production.
 
 I bring engineering, DevOps, hardware, firmware, support and enterprise customers around one plan: what ships, in what order, and what could stop it. Engineers build the software. I own the scope, priorities, risks and follow-through to release.
 
-I started in architecture, moved into software QA and grew into delivery management. Architecture taught me to coordinate specialists around one plan. QA taught me to look for what breaks before customers do. Both shape how I deliver.
+I was an architect first. On a building site nobody reports to the architect, but if the pieces don't fit, it's on you. So you learn to see the whole picture and to raise a problem before it's set in concrete. In 2021 I started over as a junior QA engineer and learned to look for what breaks before customers do. My work today feels surprisingly like a building site: many teams, different priorities, and one result that has to work for the customer.
 
 ## Key facts
 - Name: Krum Panchev (Bulgarian: Крум Панчев)
